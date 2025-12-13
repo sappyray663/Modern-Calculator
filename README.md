@@ -13,6 +13,8 @@ A modern and responsive calculator web application built using JavaScript.
 - CSS
 - JavaScript
 
+🔗 Live Demo: https://thunderous-syrniki-536b42.netlify.app
+
 ## What I Learned
 - JavaScript logic building
 - Event handling
